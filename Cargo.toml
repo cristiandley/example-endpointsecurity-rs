@@ -1,0 +1,8 @@
+[package]
+name = "es-example"
+version = "0.1.0"
+edition = "2021"
+description = "Example macOS Endpoint Security client in Rust"
+
+[dependencies]
+endpoint-sec = "0.4"
